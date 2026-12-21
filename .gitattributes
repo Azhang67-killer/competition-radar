@@ -1,0 +1,13 @@
+* text=auto
+
+# Windows batch files must keep CRLF (cmd.exe requirement; checked by tests).
+*.bat text eol=crlf
+
+# Source and docs use LF.
+*.py text eol=lf
+*.md text eol=lf
+*.txt text eol=lf
+
+# Binary assets.
+*.ico binary
+*.png binary

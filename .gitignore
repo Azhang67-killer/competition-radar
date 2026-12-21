@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+
+# Runtime data
+radar.db
+*.db
+radar.log
+run.log
+last_run.json
+settings.json
+output/
+
+# Local tooling / packaging
+绿色版/
+dist/
+build/
+*.zip
+.env
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
